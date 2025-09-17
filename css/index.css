@@ -1,0 +1,18 @@
+/*Agregar fuente*/
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: "Merriwether", sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+#inicio{
+    background:linear-gradient(rgba(0,0,0,.7)), url("../assets/images.jpg");
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+}
